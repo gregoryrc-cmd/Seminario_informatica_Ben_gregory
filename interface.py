@@ -1,6 +1,8 @@
 import customtkinter as ctk    
 import pygame
 
+#gregostoso
+
 ctk.set_appearance_mode("dark")
 
 class Aplicativo(ctk.CTk):
